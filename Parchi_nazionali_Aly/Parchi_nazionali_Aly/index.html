@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#18352d">
+    <meta name="description" content="Scopri quattro parchi nazionali italiani: Etna, Dolomiti Bellunesi, Pollino e Gran Paradiso.">
+    <title>Nature style — Parchi nazionali d'Italia</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Nature style, torna all'inizio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M37.7 7.5C23.9 8.6 12 13.7 8.4 25.1c-2.4 7.6 1.5 13.5 7.8 13.5 5.3 0 9.7-4.1 10.1-9.4 3.8 0 6.7-2.3 6.7-5.8 0-1.5-.6-2.7-1.8-3.6 4.7-1.6 7.3-5.7 6.5-12.3Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M15.2 34.7c4.7-8.6 10-13.8 17.3-19.2M21.5 27.1l-.8-6.3m5.1 1.3 5.1-1.8m-11.9 8.1-5.6-1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Nature <span class="brand-light">style</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Apri il menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+        <a href="#home">Home</a>
+        <a href="#parchi">Parchi</a>
+        <a href="#natura">Flora e fauna</a>
+        <a href="#attivita">Attività</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Italia, tutta da esplorare</span>
+          <h1 id="hero-title">Esplora i parchi <em>d’Italia</em></h1>
+          <p class="intro"><strong>Biodiversità, paesaggi, tradizioni, natura, cultura.</strong></p>
+          <p class="intro intro--secondary">I parchi naturali italiani sono un tesoro di ecosistemi ricchi, paesaggi mozzafiato e unici legami tra uomo e ambiente. Scopri flora, fauna e le storie che rendono speciale ogni angolo protetto del nostro Paese.</p>
+          <a class="text-link" href="#parchi">Scopri i parchi <span aria-hidden="true">↗</span></a>
+          <svg class="deer-art" viewBox="0 0 120 150" fill="none" aria-hidden="true">
+            <path d="M58 48c-9-9-14-19-13-31m13 31c-2-12 1-23 7-34m-7 34c7-8 15-13 25-16m-28 17c-8-7-17-10-27-10m29 12c-4 12-4 25 0 37m0-37c7 10 14 17 26 21m-27 17c-8 3-16 8-20 17m20-17c8 2 15 7 19 14m-39-14-4 39m4-39 9 40m31-40 4 41m-4-41-10 42M47 48c9-7 19-9 29-6 7 3 10 9 8 15-3 6-10 7-15 4l-10-5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="m43 18-8-5m10 4-2-9m14 7 6-8m-5 10 10-3m8 18 10-5m-10 8 12 1M29 36l-9-6m10 8-11 3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="hero-gallery" aria-label="Una selezione dei parchi italiani">
+          <a class="feature-card feature-card--etna" href="parchi/etna.html">
+            <img src="https://images.unsplash.com/photo-1641051395370-171834e9b7cb?auto=format&fit=crop&w=900&q=85" alt="Cime montuose al tramonto" fetchpriority="high">
+            <span class="card-shade"></span><span class="card-caption"><small>Sicilia</small><strong>Parco dell'<br>Etna</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card feature-card--dolomiti" href="parchi/dolomiti-bellunesi.html">
+            <img src="https://images.unsplash.com/photo-1733951828115-34a53f675c04?auto=format&fit=crop&w=900&q=85" alt="Vette delle Dolomiti tra le nuvole" fetchpriority="high">
+            <span class="card-shade"></span><span class="card-caption"><small>Veneto</small><strong>Dolomiti<br>Bellunesi</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card feature-card--pollino" href="parchi/pollino.html">
+            <img src="https://images.unsplash.com/photo-1664871513878-b43fcd34038d?auto=format&fit=crop&w=900&q=85" alt="Bosco e montagna in un paesaggio naturale">
+            <span class="card-shade"></span><span class="card-caption"><small>Basilicata e Calabria</small><strong>Parco del<br>Pollino</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="feature-card feature-card--gran-paradiso" href="parchi/gran-paradiso.html">
+            <img src="https://images.unsplash.com/photo-1651488849554-447d25afe8c3?auto=format&fit=crop&w=900&q=85" alt="Un sentiero attraversa un paesaggio montano">
+            <span class="card-shade"></span><span class="card-caption"><small>Valle d'Aosta e Piemonte</small><strong>Gran<br>Paradiso</strong></span><span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="park-section page-wrap" id="parchi" aria-labelledby="parks-title">
+        <div class="section-heading">
+          <div><span class="eyebrow"><span class="eyebrow-line"></span> Quattro mondi da scoprire</span><h2 id="parks-title">La natura, <em>senza confini.</em></h2></div>
+          <p>Dal respiro del vulcano ai silenzi d'alta quota: scegli la tua prossima meta.</p>
+        </div>
+        <div class="park-introduction">
+          <h3>Introduzione</h3>
+          <p>Scopri la biodiversità dei quattro parchi: il Gran Paradiso con i suoi ghiacciai e stambecchi, l’Etna con i crateri vulcanici e le ginestre, il Pollino con il pino loricato e i lupi, e le Dolomiti Bellunesi con le cime rocciose e le stelle alpine.</p>
+        </div>
+        <div class="park-grid">
+          <article class="park-card">
+            <img src="https://images.unsplash.com/photo-1641051395370-171834e9b7cb?auto=format&fit=crop&w=1000&q=85" alt="Paesaggio montuoso al crepuscolo" loading="lazy">
+            <div class="park-card-content"><span class="park-number">01 / SICILIA</span><h3>Parco dell'Etna</h3><p>Un paesaggio vulcanico in continua evoluzione, tra crateri, boschi e colate di lava.</p><a class="detail-button" href="parchi/etna.html">Esplora il parco <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="park-card">
+            <img src="https://images.unsplash.com/photo-1733951828115-34a53f675c04?auto=format&fit=crop&w=1000&q=85" alt="Montagne delle Dolomiti illuminate dal sole" loading="lazy">
+            <div class="park-card-content"><span class="park-number">02 / VENETO</span><h3>Dolomiti Bellunesi</h3><p>Vette spettacolari e vallate silenziose nel cuore di uno dei paesaggi alpini più amati.</p><a class="detail-button" href="parchi/dolomiti-bellunesi.html">Esplora il parco <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="park-card">
+            <img src="https://images.unsplash.com/photo-1664871513878-b43fcd34038d?auto=format&fit=crop&w=1000&q=85" alt="Foresta verde ai piedi delle montagne" loading="lazy">
+            <div class="park-card-content"><span class="park-number">03 / BASILICATA E CALABRIA</span><h3>Parco del Pollino</h3><p>Il regno del pino loricato, tra grandi faggete, canyon e panorami mediterranei.</p><a class="detail-button" href="parchi/pollino.html">Esplora il parco <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="park-card">
+            <img src="https://images.unsplash.com/photo-1651488849554-447d25afe8c3?auto=format&fit=crop&w=1000&q=85" alt="Sentiero panoramico tra le montagne" loading="lazy">
+            <div class="park-card-content"><span class="park-number">04 / VALLE D'AOSTA E PIEMONTE</span><h3>Gran Paradiso</h3><p>Il primo parco nazionale italiano: ghiacciai, praterie alpine e stambecchi.</p><a class="detail-button" href="parchi/gran-paradiso.html">Esplora il parco <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="nature-band species-section" id="natura" aria-labelledby="nature-title">
+        <div class="species-intro page-wrap">
+          <span class="eyebrow eyebrow--light"><span class="eyebrow-line"></span> Un patrimonio da proteggere</span>
+          <h2 id="nature-title">Flora e <em>fauna.</em></h2>
+          <p>Una panoramica sulla flora e fauna dei principali parchi italiani, tra specie rare, simboli e habitat unici.</p>
+        </div>
+        <div class="species-grid page-wrap">
+          <article class="species-card">
+            <img src="https://images.unsplash.com/photo-1582280823002-3a931f71fe9a?auto=format&fit=crop&w=700&q=85" alt="Paesaggio alpino tra cime e ghiacciai" loading="lazy">
+            <div class="species-content">
+              <span class="species-region">Valle d’Aosta e Piemonte</span>
+              <h3>Lo stambecco e i grandi abitanti del Gran Paradiso</h3>
+              <p>Il Parco Nazionale del Gran Paradiso ospita una straordinaria varietà di fauna alpina. Simbolo del parco è lo <strong>stambecco</strong>, salvato dall’estinzione e oggi facilmente avvistabile. Accanto a lui, la <strong>marmotta</strong>, con i suoi fischi inconfondibili, popola i prati alpini. Nei cieli, l’<strong>aquila reale</strong> regna sovrana, offrendo spettacolari voli tra le cime. La flora è altrettanto ricca, con praterie punteggiate da genziane, stelle alpine e rododendri. Gli ambienti variano dai boschi di larici e abeti alle aree glaciali, creando un habitat ideale per questa biodiversità unica.</p>
+              <a class="species-link" href="parchi/gran-paradiso.html">Parco Nazionale del Gran Paradiso <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="species-card">
+            <img src="https://images.unsplash.com/photo-1764377845793-77e68f882f3f?auto=format&fit=crop&w=700&q=85" alt="Paesaggio naturale sui versanti di un vulcano" loading="lazy">
+            <div class="species-content">
+              <span class="species-region">Sicilia</span>
+              <h3>Ginestre vulcaniche e rapaci sulle pendici dell’Etna</h3>
+              <p>Il Parco dell’Etna offre una biodiversità sorprendente, nonostante l’asprezza del terreno vulcanico. Le pendici del vulcano sono colonizzate dalla <strong>ginestra dell’Etna</strong>, una pianta resistente che fiorisce su terreni lavici, creando un contrasto spettacolare. Tra gli animali, la <strong>volpe rossa</strong> è una presenza comune, spesso avvistata lungo i sentieri. Nei cieli vola il <strong>falco pellegrino</strong>, simbolo di agilità e potenza. I boschi di querce e castagni ospitano una ricca fauna, mentre le fasce altitudinali più elevate offrono un paesaggio lunare unico.</p>
+              <a class="species-link" href="parchi/etna.html">Parco dell’Etna <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="species-card">
+            <img src="https://images.unsplash.com/photo-1665309250487-9b2f6243497e?auto=format&fit=crop&w=700&q=85" alt="Fauna selvatica in un bosco montano" loading="lazy">
+            <div class="species-content">
+              <span class="species-region">Basilicata e Calabria</span>
+              <h3>Il pino loricato e il lupo appenninico del Pollino</h3>
+              <p>Il Parco Nazionale del Pollino è noto per il suo simbolo botanico, il <strong>pino loricato</strong>, che si erge maestoso sulle rocce calcaree. Questa specie rara, con la sua corteccia a scaglie, è un monumento vivente. Tra gli animali, spicca il <strong>lupo appenninico</strong>, che si aggira silenzioso tra i boschi, e il <strong>cervo</strong>, visibile nelle radure. Le praterie ospitano <strong>orchidee selvatiche</strong>, che colorano il paesaggio con tonalità vivaci. Questa varietà di flora e fauna riflette la straordinaria biodiversità di uno dei parchi più selvaggi d’Italia.</p>
+              <a class="species-link" href="parchi/pollino.html">Parco Nazionale del Pollino <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="species-card">
+            <img src="https://images.unsplash.com/photo-1733951828122-fd541dbc0cfb?auto=format&fit=crop&w=700&q=85" alt="Cime rocciose e ambiente alpino" loading="lazy">
+            <div class="species-content">
+              <span class="species-region">Veneto</span>
+              <h3>Stelle alpine e farfalle rare delle Dolomiti Bellunesi</h3>
+              <p>Le Dolomiti Bellunesi sono un paradiso di biodiversità. Tra i prati alpini fiorisce la <strong>stella alpina</strong>, simbolo delle montagne, accompagnata da genziane e gigli. Il <strong>camoscio alpino</strong> è un abitante caratteristico delle alte quote, mentre nei boschi si possono avvistare cervi e caprioli. Tra gli insetti, spiccano le <strong>farfalle rare</strong>, che trovano rifugio nei microambienti del parco. Le foreste di faggi e abeti rossi, insieme ai pendii rocciosi, creano un ecosistema unico, ideale per la sopravvivenza di molte specie endemiche delle Dolomiti.</p>
+              <a class="species-link" href="parchi/dolomiti-bellunesi.html">Parco Nazionale delle Dolomiti Bellunesi <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="activities page-wrap" id="attivita" aria-labelledby="activities-title">
+        <div class="activities-heading">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Il tuo prossimo passo</span>
+          <h2 id="activities-title">Attività all’<em>aperto.</em></h2>
+          <p>I parchi naturali italiani offrono esperienze uniche per esplorare paesaggi straordinari: trekking panoramici, birdwatching, vulcani attivi e sentieri immersi nella biodiversità di monti e foreste.</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1733951828115-34a53f675c04?auto=format&fit=crop&w=900&q=85" alt="Cime e vallate alpine lungo un itinerario escursionistico" loading="lazy">
+            <div class="activity-card-content">
+              <span class="activity-number">01 / DOLOMITI BELLUNESI</span>
+              <h3>Trekkings sull’Alta Via delle Dolomiti</h3>
+              <p>L'Alta Via delle Dolomiti è una rete di sentieri spettacolari che attraversano cime, vallate e paesaggi mozzafiato. Ogni tappa collega rifugi alpini, offrendo un'esperienza unica tra natura incontaminata, flora endemica e panorami patrimonio UNESCO.</p>
+              <a class="activity-link" href="parchi/dolomiti-bellunesi.html">Scopri le Dolomiti Bellunesi <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1582280823002-3a931f71fe9a?auto=format&fit=crop&w=900&q=85" alt="Vette alpine nel paesaggio del Gran Paradiso" loading="lazy">
+            <div class="activity-card-content">
+              <span class="activity-number">02 / GRAN PARADISO</span>
+              <h3>Birdwatching al Gran Paradiso</h3>
+              <p>Il Parco Nazionale del Gran Paradiso è un paradiso per gli amanti del birdwatching. Qui puoi osservare aquile reali, gipeti, e rapaci alpini che solcano i cieli, oltre a specie migratorie rare. I punti di osservazione si trovano lungo i sentieri più tranquilli del parco.</p>
+              <a class="activity-link" href="parchi/gran-paradiso.html">Scopri il Gran Paradiso <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1641051395370-171834e9b7cb?auto=format&fit=crop&w=900&q=85" alt="Paesaggio montano tra sentieri e natura" loading="lazy">
+            <div class="activity-card-content">
+              <span class="activity-number">03 / ETNA</span>
+              <h3>Escursioni sui crateri dell’Etna</h3>
+              <p>Esplorare l’Etna significa camminare su un vulcano vivo, circondati da paesaggi lunari e crateri fumanti. Escursioni guidate portano alla scoperta di colate laviche recenti, formazioni uniche e vedute spettacolari sul Mar Ionio e la Sicilia orientale.</p>
+              <a class="activity-link" href="parchi/etna.html">Scopri il Parco dell’Etna <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="activity-card">
+            <img src="https://images.unsplash.com/photo-1664871513878-b43fcd34038d?auto=format&fit=crop&w=900&q=85" alt="Bosco e paesaggio naturale del Pollino" loading="lazy">
+            <div class="activity-card-content">
+              <span class="activity-number">04 / POLLINO</span>
+              <h3>Percorsi naturalistici nel Pollino</h3>
+              <p>Nel Parco Nazionale del Pollino, i percorsi naturalistici conducono tra boschi di faggi, distese di pini loricati e gole profonde. Ideali per gli escursionisti, i sentieri offrono la possibilità di incontrare lupi appenninici e cervi, oltre a scoprire panorami straordinari.</p>
+              <a class="activity-link" href="parchi/pollino.html">Scopri il Parco del Pollino <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="leave-no-trace"><span aria-hidden="true">✳</span> Resta sui sentieri, porta via i tuoi rifiuti e segui sempre le indicazioni del parco.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner page-wrap">
+        <a class="brand brand--footer" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M37.7 7.5C23.9 8.6 12 13.7 8.4 25.1c-2.4 7.6 1.5 13.5 7.8 13.5 5.3 0 9.7-4.1 10.1-9.4 3.8 0 6.7-2.3 6.7-5.8 0-1.5-.6-2.7-1.8-3.6 4.7-1.6 7.3-5.7 6.5-12.3Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M15.2 34.7c4.7-8.6 10-13.8 17.3-19.2M21.5 27.1l-.8-6.3m5.1 1.3 5.1-1.8m-11.9 8.1-5.6-1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span><span>Nature <span class="brand-light">style</span></span></a>
+        <p>Un invito a scoprire e rispettare la natura italiana.</p>
+        <a class="back-top" href="#home">Torna su <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom page-wrap"><span>© 2026 Nature style · Tutti i diritti riservati</span><span>La natura è casa. Lasciamola come l'abbiamo trovata.</span></div>
+    </footer>
+
+  </body>
+</html>
